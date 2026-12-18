@@ -54,6 +54,13 @@ export function DesktopStory() {
           <h1 className="text-white font-mono text-4xl lg:text-5xl tracking-widest uppercase leading-relaxed">
             南極を目指す物語
           </h1>
+          <a
+            href="/en"
+            lang="en"
+            className="mt-10 inline-flex items-center gap-2 rounded-full border border-white/30 bg-black/50 px-5 py-2.5 font-mono text-[11px] tracking-[0.25em] text-white/85 backdrop-blur-md transition-colors hover:border-white/60 hover:bg-black/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          >
+            ENGLISH<span className="text-white/50" lang="ja">英語版</span>→
+          </a>
         </div>
         <div className="absolute bottom-12 left-0 right-0 flex flex-col items-center gap-2 text-white/50">
           <span className="font-mono text-[10px] tracking-[0.35em] uppercase">Scroll</span>

@@ -6,6 +6,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async rewrites() {
+    return [{ source: "/en", destination: "/en/index.html" }]
+  },
 }
 
 export default nextConfig
